@@ -2,6 +2,7 @@
   "version": 2,
   "outputDirectory": "public",
   "rewrites": [
+    { "source": "/vendor/jsqr/:path*", "destination": "https://unified-qr-platform.onrender.com/vendor/jsqr/:path*" },
     { "source": "/reader", "destination": "/index.html" },
     { "source": "/share/:path*", "destination": "/index.html" }
   ]
