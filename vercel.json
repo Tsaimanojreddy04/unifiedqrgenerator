@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/reader", "destination": "/index.html" },
+    { "source": "/share/:path*", "destination": "/index.html" }
+  ]
+}
